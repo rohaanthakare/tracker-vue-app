@@ -1,0 +1,7 @@
+{
+  "name": "tracker-vue-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
